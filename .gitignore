@@ -1,0 +1,31 @@
+# dependencies and builds
+node_modules/
+dist/
+coverage/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# logs and caches
+*.log
+logs/
+.cache/
+.eslintcache
+playwright-report/
+test-results/
+.DS_Store
+
+# local-only agent files (shared config stays tracked)
+.claude/settings.local.json
+CLAUDE.local.md
+AGENTS.override.md
+.cursor/cache/
+.codex/*
+!.codex/.gitkeep
+!.codex/config.toml
+.gemini/*
+!.gemini/.gitkeep
+!.gemini/settings.json
+.agent-tmp/

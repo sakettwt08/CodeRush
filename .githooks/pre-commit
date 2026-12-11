@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = "main" ]; then
+  echo "Do not commit to main. Create a branch: git switch -c feat/<task-id>-<name>"
+  exit 1
+fi
